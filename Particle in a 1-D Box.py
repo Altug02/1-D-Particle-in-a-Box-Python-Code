@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-Created on Sat Feb 21 14:46:06 2026
 
-@author: altugaydemir
-"""
 from math import *
 import matplotlib.pyplot as plt
 
